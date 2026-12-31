@@ -111,13 +111,6 @@
     "country": "US",
     "host": "47.251.108.158"
   },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&alpn=http%2F1.1&type=ws&host=adheres-scruple.quick-cdn.net&path=%2Fws&insecure=0": {
-    "alive": true,
-    "latency": 202,
-    "time": 1798507986.3435447,
-    "country": "US",
-    "host": "adheres-scruple.quick-cdn.net"
-  },
   "vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?encryption=none&security=tls&sni=bc28780a.ferrin.uk&fp=chrome&alpn=h2&type=xhttp&path=%2F": {
     "alive": true,
     "latency": 277,
@@ -125,47 +118,12 @@
     "country": "RU",
     "host": "api.ferrin.uk"
   },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@barbered-mattocks.video-streams.org:443?type=ws&security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&host=barbered-mattocks.video-streams.org&path=%2Fws&encryption=none": {
-    "alive": true,
-    "latency": 195,
-    "time": 1798507986.3517282,
-    "country": "US",
-    "host": "barbered-mattocks.video-streams.org"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@sparkling-gadabout.quick-cdn.net:443?type=ws&security=tls&path=/ws&sni=sparkling-gadabout.quick-cdn.net&fp=chrome": {
-    "alive": true,
-    "latency": 150,
-    "time": 1798507986.48467,
-    "country": "US",
-    "host": "sparkling-gadabout.quick-cdn.net"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@barbered-mattocks.video-streams.org:443?type=ws&security=tls&path=/ws&sni=barbered-mattocks.video-streams.org&fp=chrome": {
-    "alive": true,
-    "latency": 203,
-    "time": 1798507986.3584247,
-    "country": "US",
-    "host": "barbered-mattocks.video-streams.org"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?type=ws&security=tls&sni=joyfuller-altruists.quick-cdn.net&fp=firefox&host=joyfuller-altruists.quick-cdn.net&path=%2Fws&encryption=none": {
-    "alive": true,
-    "latency": 192,
-    "time": 1798507986.4435267,
-    "country": "US",
-    "host": "joyfuller-altruists.quick-cdn.net"
-  },
   "vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?alpn=h2&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc": {
     "alive": true,
     "latency": 355,
     "time": 1798585953.8395674,
     "country": "RU",
     "host": "188.225.62.37"
-  },
-  "vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?mode=auto&path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=h2&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=bc28780a.ferrin.uk": {
-    "alive": true,
-    "latency": 272,
-    "time": 1798507986.3890882,
-    "country": "RU",
-    "host": "api.ferrin.uk"
   },
   "vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?encryption=none&security=tls&fp=chrome&type=xhttp&path=%2F": {
     "alive": true,
@@ -181,111 +139,6 @@
     "country": "RU",
     "host": "api.ferrin.uk"
   },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&fp=safari": {
-    "alive": true,
-    "latency": 316,
-    "time": 1798507987.4557664,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&fp=chrome&encryption=none": {
-    "alive": true,
-    "latency": 314,
-    "time": 1798507986.3380916,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@piracy-android.video-streams.org:443?host=piracy-android.video-streams.org&path=%2Fws&security=tls&sni=piracy-android.video-streams.org&type=ws": {
-    "alive": true,
-    "latency": 191,
-    "time": 1798507986.4525278,
-    "country": "US",
-    "host": "piracy-android.video-streams.org"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@guessable-turnpikes.cdn-content.com:443?path=%2Fws&security=tls&encryption=none&host=guessable-turnpikes.cdn-content.com&fp=chrome&type=ws&allowInsecure=0&sni=guessable-turnpikes.cdn-content.com": {
-    "alive": true,
-    "latency": 203,
-    "time": 1798507986.3658962,
-    "country": "US",
-    "host": "guessable-turnpikes.cdn-content.com"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@anecdotal-part.video-streams.org:443?host=anecdotal-part.video-streams.org&path=%2Fws&security=tls&sni=anecdotal-part.video-streams.org&type=ws": {
-    "alive": true,
-    "latency": 123,
-    "time": 1798507986.2633636,
-    "country": "US",
-    "host": "anecdotal-part.video-streams.org"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@sparkling-gadabout.quick-cdn.net:443?security=tls&type=ws&path=%2Fws&host=sparkling-gadabout.quick-cdn.net&sni=sparkling-gadabout.quick-cdn.net&fp=chrome": {
-    "alive": true,
-    "latency": 157,
-    "time": 1798507986.4903224,
-    "country": "US",
-    "host": "sparkling-gadabout.quick-cdn.net"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@guessable-turnpikes.cdn-content.com:443?type=ws&security=tls&sni=guessable-turnpikes.cdn-content.com&path=%2Fws&host=guessable-turnpikes.cdn-content.com": {
-    "alive": true,
-    "latency": 217,
-    "time": 1798507986.3890612,
-    "country": "US",
-    "host": "guessable-turnpikes.cdn-content.com"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?type=ws&security=tls&sni=joyfuller-altruists.quick-cdn.net&fp=firefox&path=%2Fws": {
-    "alive": true,
-    "latency": 382,
-    "time": 1798507986.6352236,
-    "country": "US",
-    "host": "joyfuller-altruists.quick-cdn.net"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@imaginary-warren.video-streams.org:443?security=tls&type=ws&path=%2Fws&host=imaginary-warren.video-streams.org&sni=imaginary-warren.video-streams.org&fp=chrome&encryption=none": {
-    "alive": true,
-    "latency": 248,
-    "time": 1798507986.494755,
-    "country": "US",
-    "host": "imaginary-warren.video-streams.org"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?type=ws&security=tls&path=/ws&sni=joyfuller-altruists.quick-cdn.net&fp=chrome": {
-    "alive": true,
-    "latency": 170,
-    "time": 1798507986.420438,
-    "country": "US",
-    "host": "joyfuller-altruists.quick-cdn.net"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@anecdotal-part.video-streams.org:443?security=tls&type=ws&path=%2Fws&host=anecdotal-part.video-streams.org&sni=anecdotal-part.video-streams.org&fp=chrome": {
-    "alive": true,
-    "latency": 119,
-    "time": 1798507986.2606492,
-    "country": "US",
-    "host": "anecdotal-part.video-streams.org"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&fp=chrome": {
-    "alive": true,
-    "latency": 310,
-    "time": 1798507987.458085,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&fp=firefox": {
-    "alive": true,
-    "latency": 309,
-    "time": 1798507987.468951,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&fp=ios": {
-    "alive": true,
-    "latency": 333,
-    "time": 1798507987.4997387,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&fp=qq": {
-    "alive": true,
-    "latency": 305,
-    "time": 1798507987.472208,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
   "vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&fp=firefox&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc": {
     "alive": true,
     "latency": 266,
@@ -293,75 +146,12 @@
     "country": "RU",
     "host": "188.225.62.37"
   },
-  "vless://5f8a578b-f5c0-46aa-b580-36c6ee616978@anecdotal-part.video-streams.org:443?encryption=none&type=ws&path=%2Fws&host=anecdotal-part.video-streams.org&security=tls&sni=anecdotal-part.video-streams.org&fp=chrome": {
-    "alive": true,
-    "latency": 192,
-    "time": 1798507986.236799,
-    "country": "US",
-    "host": "anecdotal-part.video-streams.org"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?encryption=none&security=tls&sni=138-16-203-130.sslip.io&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Ftransport%2Fxhttp&host=138-16-203-130.sslip.io&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&fp=safari": {
-    "alive": true,
-    "latency": 312,
-    "time": 1798507987.0060842,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?encryption=none&security=tls&sni=138-16-203-130.sslip.io&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Ftransport%2Fxhttp&host=138-16-203-130.sslip.io&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&fp=firefox": {
-    "alive": true,
-    "latency": 308,
-    "time": 1798507986.9451253,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?encryption=none&security=tls&sni=138-16-203-130.sslip.io&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Ftransport%2Fxhttp&host=138-16-203-130.sslip.io&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&fp=ios": {
-    "alive": true,
-    "latency": 321,
-    "time": 1798507987.010596,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?encryption=none&security=tls&sni=138-16-203-130.sslip.io&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Ftransport%2Fxhttp&host=138-16-203-130.sslip.io&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&fp=chrome": {
-    "alive": true,
-    "latency": 297,
-    "time": 1798507986.7978091,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?mode=stream-one&path=/fi&security=tls&alpn=h2&encryption=none&insecure=0&host=bc28780a.ferrin.uk&fp=chrome&type=xhttp&allowInsecure=0&sni=bc28780a.ferrin.uk": {
-    "alive": true,
-    "latency": 274,
-    "time": 1798507986.3490818,
-    "country": "RU",
-    "host": "api.ferrin.uk"
-  },
   "vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.5.37:443?security=tls&sni=bc28780a.ferrin.uk&type=xhttp&alpn=h2&allowInsecure=0": {
     "alive": true,
     "latency": 239,
     "time": 1798555249.0687008,
     "country": "RU",
     "host": "196.240.5.37"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D": {
-    "alive": true,
-    "latency": 329,
-    "time": 1798507986.3497386,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@barbered-mattocks.video-streams.org:443?encryption=none&security=tls&type=ws&sni=barbered-mattocks.video-streams.org&host=barbered-mattocks.video-streams.org&path=/ws": {
-    "alive": true,
-    "latency": 198,
-    "time": 1798507986.3517385,
-    "country": "US",
-    "host": "barbered-mattocks.video-streams.org"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&encryption=none&fp=qq": {
-    "alive": true,
-    "latency": 307,
-    "time": 1798507987.0468822,
-    "country": "RU",
-    "host": "138.16.203.130"
   },
   "vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?Telegram=%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad&mode=auto&path=%2F%3FTelegramPLANB_NETPLANB_NETPLANB_NETPLANB_NET&security=tls&alpn=h2&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=bc28780a.ferrin.uk": {
     "alive": true,
@@ -377,24 +167,10 @@
     "country": "RU",
     "host": "api.ferrin.uk"
   },
-  "vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.207:443?security=reality&sni=19636dx.pl6.hopnode.icu&fp=firefox&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&type=xhttp&path=%2Fb8781628721c&mode=auto": {
-    "alive": true,
-    "latency": 295,
-    "time": 1798507986.3744092,
-    "country": "IL",
-    "host": "109.66.98.207"
-  },
   "vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?security=tls&alpn=h2&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=bc28780a.ferrin.uk": {
     "alive": true,
     "latency": 285,
     "time": 1798555249.1214588,
-    "country": "RU",
-    "host": "api.ferrin.uk"
-  },
-  "vless://a7eb55b9-4309-4c82-a50b-913ea60afa58@api.ferrin.uk:443?mode=auto&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=a7eb55b9.ferrin.uk": {
-    "alive": true,
-    "latency": 290,
-    "time": 1798507986.3890803,
     "country": "RU",
     "host": "api.ferrin.uk"
   },
@@ -404,167 +180,6 @@
     "time": 1798555249.1070402,
     "country": "RU",
     "host": "api.ferrin.uk"
-  },
-  "vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?encryption=none&security=tls&sni=bc28780a.ferrin.uk&fp=firefox&alpn=h2&type=xhttp&path=%2Ffi&mode=stream-one": {
-    "alive": true,
-    "latency": 298,
-    "time": 1798507986.3936818,
-    "country": "RU",
-    "host": "api.ferrin.uk"
-  },
-  "hysteria2://1Bao3iudBk7TXRea@45.92.160.85:8443?sni=ru4-selfsni-node.nekopass.ru&alpn=h3": {
-    "alive": true,
-    "latency": 100,
-    "time": 1798507986.4224544,
-    "country": "RU",
-    "host": "45.92.160.85"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@sparkling-gadabout.quick-cdn.net:443?encryption=none&security=tls&type=ws&sni=sparkling-gadabout.quick-cdn.net&host=sparkling-gadabout.quick-cdn.net&path=/ws": {
-    "alive": true,
-    "latency": 168,
-    "time": 1798507986.432545,
-    "country": "US",
-    "host": "sparkling-gadabout.quick-cdn.net"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?encryption=none&security=tls&type=ws&sni=joyfuller-altruists.quick-cdn.net&host=joyfuller-altruists.quick-cdn.net&path=/ws": {
-    "alive": true,
-    "latency": 186,
-    "time": 1798507986.4343293,
-    "country": "US",
-    "host": "joyfuller-altruists.quick-cdn.net"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@piracy-android.video-streams.org:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=piracy-android.video-streams.org&type=ws&headerType=none&host=piracy-android.video-streams.org&path=%2Fws": {
-    "alive": true,
-    "latency": 182,
-    "time": 1798507986.4372718,
-    "country": "US",
-    "host": "piracy-android.video-streams.org"
-  },
-  "vless://d2285863-72f2-4ba5-8046-21f5066877ab@imaginary-warren.video-streams.org:443?host=imaginary-warren.video-streams.org&path=%2Fws&security=tls&sni=imaginary-warren.video-streams.org&type=ws": {
-    "alive": true,
-    "latency": 262,
-    "time": 1798507986.499286,
-    "country": "US",
-    "host": "imaginary-warren.video-streams.org"
-  },
-  "vless://1b8a3382-bd9c-4d7b-9975-ee45e7b4590b@72.56.247.88:457?security=tls&type=grpc&sni=s12.24buratino.ru&serviceName=buratino&fp=qq": {
-    "alive": true,
-    "latency": 304,
-    "time": 1798507986.7409296,
-    "country": "RU",
-    "host": "72.56.247.88"
-  },
-  "vless://1b8a3382-bd9c-4d7b-9975-ee45e7b4590b@72.56.247.88:457?security=tls&sni=s12.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=edge": {
-    "alive": true,
-    "latency": 308,
-    "time": 1798507986.7409434,
-    "country": "RU",
-    "host": "72.56.247.88"
-  },
-  "vless://1b8a3382-bd9c-4d7b-9975-ee45e7b4590b@72.56.247.88:457?security=tls&sni=s12.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=firefox": {
-    "alive": true,
-    "latency": 296,
-    "time": 1798507986.7409506,
-    "country": "RU",
-    "host": "72.56.247.88"
-  },
-  "vless://1b8a3382-bd9c-4d7b-9975-ee45e7b4590b@72.56.247.88:457?security=tls&sni=s12.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome": {
-    "alive": true,
-    "latency": 302,
-    "time": 1798507986.7419055,
-    "country": "RU",
-    "host": "72.56.247.88"
-  },
-  "vless://1b8a3382-bd9c-4d7b-9975-ee45e7b4590b@72.56.247.88:457?security=tls&type=grpc&sni=s12.24buratino.ru&serviceName=buratino&fp=firefox": {
-    "alive": true,
-    "latency": 303,
-    "time": 1798507986.7434928,
-    "country": "RU",
-    "host": "72.56.247.88"
-  },
-  "vless://1b8a3382-bd9c-4d7b-9975-ee45e7b4590b@72.56.247.88:457?security=tls&type=grpc&sni=s12.24buratino.ru&serviceName=buratino&fp=edge": {
-    "alive": true,
-    "latency": 313,
-    "time": 1798507986.7583122,
-    "country": "RU",
-    "host": "72.56.247.88"
-  },
-  "vless://d369eef9-dd45-44ad-842c-4db17eedc759@45.11.26.108:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=ios": {
-    "alive": true,
-    "latency": 357,
-    "time": 1798507986.8105726,
-    "country": "RU",
-    "host": "45.11.26.108"
-  },
-  "vless://d369eef9-dd45-44ad-842c-4db17eedc759@45.11.26.108:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=safari": {
-    "alive": true,
-    "latency": 375,
-    "time": 1798507986.8258421,
-    "country": "RU",
-    "host": "45.11.26.108"
-  },
-  "vless://d369eef9-dd45-44ad-842c-4db17eedc759@45.11.26.108:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=firefox": {
-    "alive": true,
-    "latency": 380,
-    "time": 1798507986.8258572,
-    "country": "RU",
-    "host": "45.11.26.108"
-  },
-  "vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@195.133.61.26:8445?security=reality&type=tcp&sni=www.bouyguestelecom.fr&flow=xtls-rprx-vision&pbk=-06whpO_8S6pIllqOaex5hXNs3Hr5Qy-d3VEpjNkKGQ&sid=e17cc0e119c309e5&fp=chrome": {
-    "alive": true,
-    "latency": 488,
-    "time": 1798507986.9469202,
-    "country": "RU",
-    "host": "195.133.61.26"
-  },
-  "vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@195.133.61.26:8445?security=reality&type=tcp&sni=www.bouyguestelecom.fr&flow=xtls-rprx-vision&pbk=-06whpO_8S6pIllqOaex5hXNs3Hr5Qy-d3VEpjNkKGQ&sid=e17cc0e119c309e5&fp=firefox": {
-    "alive": true,
-    "latency": 487,
-    "time": 1798507986.9469316,
-    "country": "RU",
-    "host": "195.133.61.26"
-  },
-  "vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@195.133.61.26:8445?security=reality&type=tcp&sni=www.bouyguestelecom.fr&flow=xtls-rprx-vision&pbk=-06whpO_8S6pIllqOaex5hXNs3Hr5Qy-d3VEpjNkKGQ&sid=e17cc0e119c309e5&fp=ios": {
-    "alive": true,
-    "latency": 469,
-    "time": 1798507986.9521377,
-    "country": "RU",
-    "host": "195.133.61.26"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?encryption=none&security=tls&sni=138-16-203-130.sslip.io&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Ftransport%2Fxhttp&host=138-16-203-130.sslip.io&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&fp=qq": {
-    "alive": true,
-    "latency": 302,
-    "time": 1798507986.9932306,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&encryption=none&fp=firefox": {
-    "alive": true,
-    "latency": 302,
-    "time": 1798507986.9965103,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&encryption=none&fp=ios": {
-    "alive": true,
-    "latency": 308,
-    "time": 1798507987.0050683,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&encryption=none&fp=chrome": {
-    "alive": true,
-    "latency": 315,
-    "time": 1798507987.0600388,
-    "country": "RU",
-    "host": "138.16.203.130"
-  },
-  "vless://e006929e-f674-000c-adfb-7f02f72a25b1@138.16.203.130:443?security=tls&sni=138-16-203-130.sslip.io&type=xhttp&host=138-16-203-130.sslip.io&path=%2Ftransport%2Fxhttp&mode=auto&extra=%7B%22mode%22%3A%22auto%22%7D&encryption=none&fp=safari": {
-    "alive": true,
-    "latency": 325,
-    "time": 1798507987.084349,
-    "country": "RU",
-    "host": "138.16.203.130"
   },
   "vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?encryption=none&security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&host=a96fc085.ferrin.uk&mode=auto&fp=firefox": {
     "alive": true,
@@ -670,13 +285,6 @@
     "time": 1798555249.4418676,
     "country": "RU",
     "host": "66.90.90.165"
-  },
-  "vless://5a35eab4-740e-49dd-851b-a48c1e7bd6d6@wallweb-europe1-feri.orkant.dev:443?path=/alf-ws-17b2&security=tls&encryption=none&insecure=0&host=wallweb-europe1-feri.orkant.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-europe1-feri.orkant.dev": {
-    "alive": true,
-    "latency": 1175,
-    "time": 1798508046.450507,
-    "country": "US",
-    "host": "wallweb-europe1-feri.orkant.dev"
   },
   "vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.5.37:443?security=tls&sni=bc28780a.ferrin.uk&type=xhttp&path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&alpn=h2&allowInsecure=0": {
     "alive": true,
@@ -1051,8 +659,8 @@
   },
   "trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&fp=android": {
     "alive": true,
-    "latency": 1149,
-    "time": 1798608187.0139372,
+    "latency": 299,
+    "time": 1798694720.0564888,
     "country": "US",
     "host": "proxy.csctvawtfagent.com"
   },
@@ -1580,5 +1188,12 @@
     "time": 1798674599.8376153,
     "country": "RU",
     "host": "188.68.220.111"
+  },
+  "trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&fp=&type=ws&path=/trojan-cf": {
+    "alive": true,
+    "latency": 301,
+    "time": 1798694720.058042,
+    "country": "US",
+    "host": "proxy.csctvawtfagent.com"
   }
 }
